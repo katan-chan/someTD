@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Wolf Runner Enemy -->
+  <defs>
+    <radialGradient id="wolfGrad">
+      <stop offset="0%" style="stop-color:#696969;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2F2F2F;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Body -->
+  <ellipse cx="24" cy="28" rx="14" ry="10" fill="url(#wolfGrad)"/>
+  
+  <!-- Head -->
+  <circle cx="18" cy="18" r="8" fill="#5A5A5A"/>
+  
+  <!-- Ears -->
+  <polygon points="14,12 12,8 16,10" fill="#3F3F3F"/>
+  <polygon points="22,12 24,8 20,10" fill="#3F3F3F"/>
+  
+  <!-- Snout -->
+  <ellipse cx="15" cy="20" rx="4" ry="3" fill="#4A4A4A"/>
+  
+  <!-- Eye -->
+  <circle cx="17" cy="17" r="2" fill="#FF0000"/>
+  
+  <!-- Legs -->
+  <rect x="16" y="36" width="3" height="8" fill="#3F3F3F"/>
+  <rect x="21" y="36" width="3" height="8" fill="#3F3F3F"/>
+  <rect x="26" y="36" width="3" height="8" fill="#3F3F3F"/>
+  <rect x="31" y="36" width="3" height="8" fill="#3F3F3F"/>
+  
+  <!-- Tail -->
+  <path d="M 38 28 Q 42 25 44 22" stroke="#5A5A5A" stroke-width="3" fill="none"/>
+</svg>

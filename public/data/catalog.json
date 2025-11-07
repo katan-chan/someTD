@@ -1,0 +1,150 @@
+{
+  "units": {
+    "hero_tactician": {
+      "id": "hero_tactician",
+      "displayName": "Quân Sư Lục Giác",
+      "tags": ["hero", "support"],
+      "base": {
+        "hp": 500,
+        "maxHp": 500,
+        "armor": 5,
+        "moveSpeed": 2.5,
+        "attackDamage": 25,
+        "attackSpeed": 1.5,
+        "attackRange": 2
+      },
+      "skills": ["hex_command", "break_formation"]
+    },
+    "light_cavalry": {
+      "id": "light_cavalry",
+      "displayName": "Kỵ Binh Nhẹ",
+      "tags": ["soldier", "cavalry", "fast"],
+      "base": {
+        "hp": 120,
+        "maxHp": 120,
+        "armor": 2,
+        "moveSpeed": 4.0,
+        "attackDamage": 35,
+        "attackSpeed": 1.2,
+        "attackRange": 1
+      },
+      "skills": ["charge"]
+    },
+    "wolf_runner": {
+      "id": "wolf_runner",
+      "displayName": "Cẩu Vương",
+      "tags": ["mob", "runner", "fast"],
+      "base": {
+        "hp": 80,
+        "maxHp": 80,
+        "armor": 0,
+        "moveSpeed": 3.5,
+        "attackDamage": 20,
+        "attackSpeed": 1.5,
+        "attackRange": 1
+      },
+      "ai": {
+        "behavior": "runner",
+        "params": {
+          "slow_threshold": 0.4,
+          "reroute_margin": 0.15
+        }
+      }
+    },
+    "boss_triangle": {
+      "id": "boss_triangle",
+      "displayName": "Tổng Trấn Tam Giác",
+      "tags": ["boss", "elite", "armored"],
+      "base": {
+        "hp": 2000,
+        "maxHp": 2000,
+        "armor": 15,
+        "moveSpeed": 1.5,
+        "attackDamage": 80,
+        "attackSpeed": 0.8,
+        "attackRange": 2
+      },
+      "ai": {
+        "behavior": "boss_triangle",
+        "params": {
+          "phase_thresholds": [0.8, 0.6, 0.4, 0.2],
+          "shield_rotation_speed": 60,
+          "rally_interval": 900,
+          "rally_hero_distance": 3
+        }
+      }
+    }
+  },
+  "structures": {
+    "wall": {
+      "id": "wall",
+      "displayName": "Tường Thành",
+      "category": "defense",
+      "blocks": true
+    },
+    "tower": {
+      "id": "tower",
+      "displayName": "Tháp Canh",
+      "category": "defense",
+      "blocks": true
+    },
+    "keep": {
+      "id": "keep",
+      "displayName": "Thành Chính",
+      "category": "core",
+      "blocks": true
+    }
+  },
+  "skills": {
+    "hex_command": {
+      "id": "hex_command",
+      "name": "Hex Command",
+      "targetType": "self",
+      "cooldown": 720,
+      "radius": 2,
+      "effects": [
+        {
+          "effect": "buff",
+          "percent": 0.2,
+          "duration": 360
+        },
+        {
+          "effect": "speedup",
+          "percent": 0.1,
+          "duration": 360
+        }
+      ]
+    },
+    "break_formation": {
+      "id": "break_formation",
+      "name": "Break Formation",
+      "targetType": "tile",
+      "cooldown": 1500,
+      "radius": 2,
+      "effects": [
+        {
+          "effect": "slow",
+          "percent": 0.3,
+          "duration": 180
+        },
+        {
+          "effect": "stun",
+          "duration": 30
+        }
+      ]
+    },
+    "charge": {
+      "id": "charge",
+      "name": "Charge",
+      "targetType": "none",
+      "cooldown": 300,
+      "effects": [
+        {
+          "effect": "buff",
+          "percent": 0.5,
+          "duration": 60
+        }
+      ]
+    }
+  }
+}

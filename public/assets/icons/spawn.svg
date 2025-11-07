@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Spawn Point Icon -->
+  <defs>
+    <radialGradient id="spawnGrad">
+      <stop offset="0%" style="stop-color:#00FF00;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#006400;stop-opacity:0.3" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Portal ring -->
+  <circle cx="24" cy="24" r="18" fill="none" stroke="#00FF00" stroke-width="3" opacity="0.6"/>
+  <circle cx="24" cy="24" r="14" fill="url(#spawnGrad)"/>
+  
+  <!-- Energy particles -->
+  <circle cx="24" cy="12" r="2" fill="#00FF00" opacity="0.8"/>
+  <circle cx="36" cy="24" r="2" fill="#00FF00" opacity="0.8"/>
+  <circle cx="24" cy="36" r="2" fill="#00FF00" opacity="0.8"/>
+  <circle cx="12" cy="24" r="2" fill="#00FF00" opacity="0.8"/>
+  
+  <!-- Center symbol -->
+  <polygon points="24,18 28,24 24,30 20,24" fill="#FFFFFF" opacity="0.9"/>
+  
+  <!-- Rotation effect -->
+  <path d="M 24 8 A 16 16 0 0 1 40 24" stroke="#00FF00" stroke-width="2" fill="none" opacity="0.4" stroke-dasharray="4,4"/>
+</svg>

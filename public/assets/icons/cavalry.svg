@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Light Cavalry Unit -->
+  <defs>
+    <linearGradient id="cavalryGrad">
+      <stop offset="0%" style="stop-color:#4169E1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E3A8A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Horse body -->
+  <ellipse cx="24" cy="30" rx="12" ry="8" fill="#8B4513"/>
+  
+  <!-- Horse head -->
+  <circle cx="32" cy="24" r="5" fill="#A0522D"/>
+  
+  <!-- Legs -->
+  <rect x="18" y="36" width="2" height="8" fill="#654321"/>
+  <rect x="22" y="36" width="2" height="8" fill="#654321"/>
+  <rect x="26" y="36" width="2" height="8" fill="#654321"/>
+  <rect x="30" y="36" width="2" height="8" fill="#654321"/>
+  
+  <!-- Rider body -->
+  <ellipse cx="22" cy="22" rx="6" ry="8" fill="url(#cavalryGrad)"/>
+  
+  <!-- Helmet -->
+  <circle cx="22" cy="16" r="4" fill="#C0C0C0"/>
+  <polygon points="22,12 20,14 24,14" fill="#FFD700"/>
+  
+  <!-- Shield -->
+  <circle cx="16" cy="24" r="4" fill="#4169E1" stroke="#FFD700" stroke-width="1"/>
+  
+  <!-- Lance -->
+  <line x1="28" y1="18" x2="40" y2="10" stroke="#8B4513" stroke-width="2"/>
+  <polygon points="40,10 42,8 44,10" fill="#C0C0C0"/>
+</svg>

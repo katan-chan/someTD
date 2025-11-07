@@ -1,0 +1,24 @@
+{
+  "name": "hex-tower-defense",
+  "version": "1.0.0",
+  "description": "Hex-based Tower Defense Game - Data-driven, ECS architecture",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": ["hex", "tower-defense", "ecs", "pathfinding", "flow-field"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  },
+  "dependencies": {
+    "pixi.js": "^7.3.3"
+  }
+}
